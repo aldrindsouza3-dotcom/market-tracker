@@ -274,5 +274,17 @@
   "usdinr": 92.71499633789062,
   "advancers": 68,
   "decliners": 21
+ },
+ {
+  "date": "2026-12-08",
+  "regime": "MIXED",
+  "breadth": 0.596,
+  "nifty": 25698.900390625,
+  "sensex": 83796.9375,
+  "gold": 3785.5,
+  "silver": 45.07500076293945,
+  "usdinr": 92.71499633789062,
+  "advancers": 32,
+  "decliners": 57
  }
 ]
