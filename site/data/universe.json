@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T23:40:34.764469+05:30",
+"generated_at": "2026-12-17T03:13:09.850571+05:30",
 "asof": "2026-12-16",
 "source": "NSE",
 "total": 3418,
@@ -9,7 +9,7 @@
 "health": {
 "status": "ok",
 "asof": "2026-12-16",
-"stale_days": 0,
+"stale_days": 1,
 "absurd_moves": 2,
 "issues": []
 },
