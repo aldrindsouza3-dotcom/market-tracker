@@ -350,13 +350,13 @@
  {
   "date": "2026-12-16",
   "regime": "RISK-ON",
-  "breadth": 0.629,
+  "breadth": 0.64,
   "nifty": 25931.5,
   "sensex": 84602.546875,
-  "gold": 3704.300048828125,
-  "silver": 42.4900016784668,
+  "gold": 3694.60009765625,
+  "silver": 42.27000045776367,
   "usdinr": 91.9800033569336,
-  "advancers": 42,
-  "decliners": 47
+  "advancers": 49,
+  "decliners": 38
  }
 ]
