@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-22T03:45:08.324232+05:30",
+"generated_at": "2026-12-22T04:08:38.505640+05:30",
 "asof": "2026-12-21",
 "source": "NSE",
 "total": 3447,
@@ -61,7 +61,7 @@
 },
 {
 "symbol": "PRISMOYO",
-"name": "PRISMOYO",
+"name": "Oravel Stays Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 15.1,
@@ -76,7 +76,7 @@
 },
 {
 "symbol": "ATOMBERG",
-"name": "ATOMBERG",
+"name": "Atomberg Technologies Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 171.31,
@@ -166,7 +166,7 @@
 },
 {
 "symbol": "INCRDFIN",
-"name": "INCRDFIN",
+"name": "InCred Holdings Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 148.26,
@@ -1561,7 +1561,7 @@
 },
 {
 "symbol": "LALBABA",
-"name": "LALBABA",
+"name": "Lalbaba Engineering Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 492.6,
@@ -1996,7 +1996,7 @@
 },
 {
 "symbol": "FIBE",
-"name": "FIBE",
+"name": "Social Worth Technologies Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 197.74,
@@ -6736,7 +6736,7 @@
 },
 {
 "symbol": "VERITASFIN",
-"name": "VERITASFIN",
+"name": "Veritas Finance Limited",
 "series": "EQ",
 "board": "Mainboard",
 "close": 304.0,
@@ -24871,7 +24871,7 @@
 },
 {
 "symbol": "KRISHNAGVK",
-"name": "KRISHNAGVK",
+"name": "KRISHNA GVK LUXURY HOTELS LIMITED",
 "series": "EQ",
 "board": "Mainboard",
 "close": 288.1,
@@ -40771,7 +40771,7 @@
 },
 {
 "symbol": "ARCOTECH",
-"name": "ARCOTECH",
+"name": "Arcotech Limited",
 "series": "BE",
 "board": "Mainboard",
 "close": 8.3,
@@ -41026,7 +41026,7 @@
 },
 {
 "symbol": "HITECHCORP",
-"name": "Hitech Corporation Limited",
+"name": "HITECHCORP",
 "series": "BE",
 "board": "Mainboard",
 "close": 420.2,
