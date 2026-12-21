@@ -394,5 +394,17 @@
   "usdinr": 92.29499816894531,
   "advancers": 35,
   "decliners": 52
+ },
+ {
+  "date": "2026-12-21",
+  "regime": "RISK-ON",
+  "breadth": 0.602,
+  "nifty": 25562.55078125,
+  "sensex": 83165.6171875,
+  "gold": 3653.39990234375,
+  "silver": 42.84000015258789,
+  "usdinr": 92.36000061035156,
+  "advancers": 20,
+  "decliners": 68
  }
 ]
