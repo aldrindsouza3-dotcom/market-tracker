@@ -410,13 +410,13 @@
  {
   "date": "2026-12-22",
   "regime": "MIXED",
-  "breadth": 0.568,
+  "breadth": 0.562,
   "nifty": 25465.19921875,
   "sensex": 82756.25,
-  "gold": 3594.699951171875,
-  "silver": 41.0,
+  "gold": 3612.5,
+  "silver": 41.334999084472656,
   "usdinr": 92.77999877929688,
   "advancers": 23,
-  "decliners": 63
+  "decliners": 64
  }
 ]
