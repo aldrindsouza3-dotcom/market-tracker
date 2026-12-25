@@ -1384,11 +1384,44 @@
    "status": "OPEN",
    "last": 1187.0,
    "pnl_pct": -4.89
+  },
+  {
+   "date": "2026-12-26",
+   "symbol": "ICICIBANK.NS",
+   "name": "ICICI Bank",
+   "entry": 1630.0,
+   "stop": 1569.37,
+   "target": 1720.95,
+   "status": "OPEN",
+   "last": 1630.0,
+   "pnl_pct": 0.0
+  },
+  {
+   "date": "2026-12-26",
+   "symbol": "COFORGE.NS",
+   "name": "Coforge",
+   "entry": 2180.0,
+   "stop": 2033.07,
+   "target": 2400.4,
+   "status": "OPEN",
+   "last": 2180.0,
+   "pnl_pct": 0.0
+  },
+  {
+   "date": "2026-12-26",
+   "symbol": "KOTAKBANK.NS",
+   "name": "Kotak Mahindra Bank",
+   "entry": 510.0,
+   "stop": 488.8,
+   "target": 541.8,
+   "status": "OPEN",
+   "last": 510.0,
+   "pnl_pct": 0.0
   }
  ],
  "summary": {
-  "total": 119,
-  "open": 43,
+  "total": 122,
+  "open": 46,
   "hit_rate": 0.329
  }
 }
