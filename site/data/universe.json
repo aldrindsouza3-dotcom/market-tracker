@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T23:29:30.750200+05:30",
+"generated_at": "2026-12-29T04:52:07.277893+05:30",
 "asof": "2026-12-28",
 "source": "BSE",
 "total": 2746,
@@ -9,7 +9,7 @@
 "health": {
 "status": "ok",
 "asof": "2026-12-28",
-"stale_days": 0,
+"stale_days": 1,
 "absurd_moves": 0,
 "issues": []
 },
@@ -46,7 +46,7 @@
 },
 {
 "symbol": "CARLINDIA",
-"name": "CARLINDIA",
+"name": "Carlsberg India Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 504.0,
@@ -751,7 +751,7 @@
 },
 {
 "symbol": "UJINPHARMA",
-"name": "UJINPHARMA",
+"name": "Ujin Pharma Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 164.35,
@@ -1051,7 +1051,7 @@
 },
 {
 "symbol": "APPLCONTNR",
-"name": "APPLCONTNR",
+"name": "APPL Containers Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 880.95,
@@ -1336,7 +1336,7 @@
 },
 {
 "symbol": "ANJALILAB",
-"name": "ANJALILAB",
+"name": "Anjali LabTech Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 835.45,
@@ -1516,7 +1516,7 @@
 },
 {
 "symbol": "SVATANTRA",
-"name": "SVATANTRA",
+"name": "Svatantra Microfin Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 111.15,
@@ -4366,7 +4366,7 @@
 },
 {
 "symbol": "SILLVERTON",
-"name": "SILLVERTON",
+"name": "Sillverton Industries Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 70.05,
@@ -4441,7 +4441,7 @@
 },
 {
 "symbol": "HOTELPOLO",
-"name": "HOTELPOLO",
+"name": "Hotel Polo Towers Limited",
 "series": "B",
 "board": "Mainboard",
 "close": 221.4,
