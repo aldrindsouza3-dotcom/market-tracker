@@ -518,13 +518,13 @@
  {
   "date": "2027-01-01",
   "regime": "MIXED",
-  "breadth": 0.517,
+  "breadth": 0.523,
   "nifty": 25275.5,
   "sensex": 82228.828125,
   "gold": 3596.699951171875,
   "silver": 42.44200134277344,
   "usdinr": 93.55500030517578,
   "advancers": 36,
-  "decliners": 53
+  "decliners": 52
  }
 ]
